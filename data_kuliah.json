@@ -1,0 +1,19 @@
+{
+  "jadwal": [
+    {
+      "nama": "ddp",
+      "hari": "Kamis",
+      "mulai": "12:43",
+      "selesai": "15:00",
+      "ruang": "jbh"
+    },
+    {
+      "nama": "g",
+      "hari": "Kamis",
+      "mulai": "12:51",
+      "selesai": "16:03",
+      "ruang": "yuu"
+    }
+  ],
+  "tugas": []
+}
